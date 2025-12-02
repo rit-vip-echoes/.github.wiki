@@ -1,6 +1,9 @@
 # Goal
 _One sentence goal of the system._
 
+# Sources
+_Note any sources or inspiration for the system._
+
 # Overview
 _Overview of how the system works._
 
